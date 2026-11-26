@@ -1,0 +1,603 @@
+fileFormatVersion: 2
+guid: 832353fa4d4758d48a27a628f866c1dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1503575942620571513
+    second: 8-Frame Green Dress Idle Sprite Sheet_0
+  - first:
+      213: 4288297532443376386
+    second: 8-Frame Green Dress Idle Sprite Sheet_1
+  - first:
+      213: -997655495386857676
+    second: 8-Frame Green Dress Idle Sprite Sheet_2
+  - first:
+      213: -1826164104344018777
+    second: 8-Frame Green Dress Idle Sprite Sheet_3
+  - first:
+      213: -860193073339361731
+    second: 8-Frame Green Dress Idle Sprite Sheet_4
+  - first:
+      213: 6474498694942451286
+    second: 8-Frame Green Dress Idle Sprite Sheet_5
+  - first:
+      213: -7702759907621120553
+    second: 8-Frame Green Dress Idle Sprite Sheet_6
+  - first:
+      213: -7437613472648494541
+    second: 8-Frame Green Dress Idle Sprite Sheet_7
+  - first:
+      213: -3308124587356559317
+    second: 8-Frame Green Dress Idle Sprite Sheet_8
+  - first:
+      213: -6611801427678385007
+    second: 8-Frame Green Dress Idle Sprite Sheet_9
+  - first:
+      213: -3722953380155787652
+    second: 8-Frame Green Dress Idle Sprite Sheet_10
+  - first:
+      213: -2571872272367245587
+    second: 8-Frame Green Dress Idle Sprite Sheet_11
+  - first:
+      213: 3585090259504007037
+    second: 8-Frame Green Dress Idle Sprite Sheet_12
+  - first:
+      213: 5788749573607878738
+    second: 8-Frame Green Dress Idle Sprite Sheet_13
+  - first:
+      213: 9188103750086704965
+    second: 8-Frame Green Dress Idle Sprite Sheet_14
+  - first:
+      213: 5241357925455465589
+    second: 8-Frame Green Dress Idle Sprite Sheet_15
+  - first:
+      213: -811167660190509050
+    second: 8-Frame Green Dress Idle Sprite Sheet_16
+  - first:
+      213: -9136373997200163891
+    second: 8-Frame Green Dress Idle Sprite Sheet_17
+  - first:
+      213: 957258476919719659
+    second: 8-Frame Green Dress Idle Sprite Sheet_18
+  - first:
+      213: -3912624205315590176
+    second: 8-Frame Green Dress Idle Sprite Sheet_19
+  - first:
+      213: -1404933541200079970
+    second: 8-Frame Green Dress Idle Sprite Sheet_20
+  - first:
+      213: 2766369319671587917
+    second: 8-Frame Green Dress Idle Sprite Sheet_21
+  - first:
+      213: -1578386234593571417
+    second: 8-Frame Green Dress Idle Sprite Sheet_22
+  - first:
+      213: -3961284717064710289
+    second: 8-Frame Green Dress Idle Sprite Sheet_23
+  - first:
+      213: -209754770320318490
+    second: 8-Frame Green Dress Idle Sprite Sheet_24
+  - first:
+      213: -911815552531545560
+    second: 8-Frame Green Dress Idle Sprite Sheet_25
+  - first:
+      213: -3859020499371500857
+    second: 8-Frame Green Dress Idle Sprite Sheet_26
+  - first:
+      213: -7041125418773266014
+    second: 8-Frame Green Dress Idle Sprite Sheet_27
+  - first:
+      213: -461998806423027764
+    second: 8-Frame Green Dress Idle Sprite Sheet_28
+  - first:
+      213: -8400856984305084628
+    second: 8-Frame Green Dress Idle Sprite Sheet_29
+  - first:
+      213: -1824145043910944412
+    second: 8-Frame Green Dress Idle Sprite Sheet_30
+  - first:
+      213: 4448791405067454867
+    second: 8-Frame Green Dress Idle Sprite Sheet_31
+  - first:
+      213: -3057886252709060834
+    second: 8-Frame Green Dress Idle Sprite Sheet_32
+  - first:
+      213: 5910491104646995810
+    second: 8-Frame Green Dress Idle Sprite Sheet_33
+  - first:
+      213: 4922695141237818031
+    second: 8-Frame Green Dress Idle Sprite Sheet_34
+  - first:
+      213: 5327678663733871027
+    second: 8-Frame Green Dress Idle Sprite Sheet_35
+  - first:
+      213: 4183871845977939407
+    second: 8-Frame Green Dress Idle Sprite Sheet_36
+  - first:
+      213: 120242321706847394
+    second: 8-Frame Green Dress Idle Sprite Sheet_37
+  - first:
+      213: -3616545930179779055
+    second: 8-Frame Green Dress Idle Sprite Sheet_38
+  - first:
+      213: 7781922410937636467
+    second: 8-Frame Green Dress Idle Sprite Sheet_39
+  - first:
+      213: 5392286230760163023
+    second: 8-Frame Green Dress Idle Sprite Sheet_40
+  - first:
+      213: -6588227190451808698
+    second: 8-Frame Green Dress Idle Sprite Sheet_41
+  - first:
+      213: -5180344515811709856
+    second: 8-Frame Green Dress Idle Sprite Sheet_42
+  - first:
+      213: -7286602730043442796
+    second: 8-Frame Green Dress Idle Sprite Sheet_43
+  - first:
+      213: -1093023766282375170
+    second: 8-Frame Green Dress Idle Sprite Sheet_44
+  - first:
+      213: -3067657143427743464
+    second: 8-Frame Green Dress Idle Sprite Sheet_45
+  - first:
+      213: 8180710118842605301
+    second: 8-Frame Green Dress Idle Sprite Sheet_46
+  - first:
+      213: 7816541427584708451
+    second: 8-Frame Green Dress Idle Sprite Sheet_47
+  - first:
+      213: -2923644939495948912
+    second: 8-Frame Green Dress Idle Sprite Sheet_48
+  - first:
+      213: -4598888255819188827
+    second: 8-Frame Green Dress Idle Sprite Sheet_49
+  - first:
+      213: -2877819504324736721
+    second: 8-Frame Green Dress Idle Sprite Sheet_50
+  - first:
+      213: 705598510589255611
+    second: 8-Frame Green Dress Idle Sprite Sheet_51
+  - first:
+      213: 2053465371138839694
+    second: 8-Frame Green Dress Idle Sprite Sheet_52
+  - first:
+      213: 1861615506742032746
+    second: 8-Frame Green Dress Idle Sprite Sheet_53
+  - first:
+      213: 930615760724085924
+    second: 8-Frame Green Dress Idle Sprite Sheet_54
+  - first:
+      213: -1145363139114922635
+    second: 8-Frame Green Dress Idle Sprite Sheet_55
+  - first:
+      213: -6784008180183761646
+    second: 8-Frame Green Dress Idle Sprite Sheet_56
+  - first:
+      213: -4558902390083615489
+    second: 8-Frame Green Dress Idle Sprite Sheet_57
+  - first:
+      213: 4105727712163869375
+    second: 8-Frame Green Dress Idle Sprite Sheet_58
+  - first:
+      213: -4319438121218265287
+    second: 8-Frame Green Dress Idle Sprite Sheet_59
+  - first:
+      213: -2633645512192456817
+    second: 8-Frame Green Dress Idle Sprite Sheet_60
+  - first:
+      213: 4594852682709541138
+    second: 8-Frame Green Dress Idle Sprite Sheet_61
+  - first:
+      213: -811128836449694412
+    second: 8-Frame Green Dress Idle Sprite Sheet_62
+  - first:
+      213: -7481768470660539290
+    second: 8-Frame Green Dress Idle Sprite Sheet_63
+  - first:
+      213: 4414475333256284498
+    second: 8-Frame Green Dress Idle Sprite Sheet_64
+  - first:
+      213: 7144073426426435198
+    second: 8-Frame Green Dress Idle Sprite Sheet_65
+  - first:
+      213: -5560903377282497974
+    second: 8-Frame Green Dress Idle Sprite Sheet_66
+  - first:
+      213: 8423484378565102888
+    second: 8-Frame Green Dress Idle Sprite Sheet_67
+  - first:
+      213: 3687182974769022375
+    second: 8-Frame Green Dress Idle Sprite Sheet_68
+  - first:
+      213: 7308573159167489033
+    second: 8-Frame Green Dress Idle Sprite Sheet_69
+  - first:
+      213: -1308479151639191588
+    second: 8-Frame Green Dress Idle Sprite Sheet_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 148
+        width: 275
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977e8b08a56cdd410800000000000000
+      internalID: 1503575942620571513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 149
+        width: 261
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bb878a2e7138b30800000000000000
+      internalID: 4288297532443376386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 149
+        width: 274
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fff3ddc9d9722f0800000000000000
+      internalID: -997655495386857676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 149
+        width: 267
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0610b2c6928a6e0800000000000000
+      internalID: -1826164104344018777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 149
+        width: 267
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d361b5115faff04f0800000000000000
+      internalID: -860193073339361731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 147
+        width: 267
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65666ca724a0ad950800000000000000
+      internalID: 6474498694942451286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 146
+        width: 267
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d55f1cccac4a1590800000000000000
+      internalID: -7702759907621120553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 8-Frame Green Dress Idle Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 146
+        width: 267
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332802ae3f948c890800000000000000
+      internalID: -7437613472648494541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ad72ca201ba18dd4a80d52b37b364740
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      8-Frame Green Dress Idle Sprite Sheet_0: 1503575942620571513
+      8-Frame Green Dress Idle Sprite Sheet_1: 4288297532443376386
+      8-Frame Green Dress Idle Sprite Sheet_10: -3722953380155787652
+      8-Frame Green Dress Idle Sprite Sheet_11: -2571872272367245587
+      8-Frame Green Dress Idle Sprite Sheet_12: 3585090259504007037
+      8-Frame Green Dress Idle Sprite Sheet_13: 5788749573607878738
+      8-Frame Green Dress Idle Sprite Sheet_14: 9188103750086704965
+      8-Frame Green Dress Idle Sprite Sheet_15: 5241357925455465589
+      8-Frame Green Dress Idle Sprite Sheet_16: -811167660190509050
+      8-Frame Green Dress Idle Sprite Sheet_17: -9136373997200163891
+      8-Frame Green Dress Idle Sprite Sheet_18: 957258476919719659
+      8-Frame Green Dress Idle Sprite Sheet_19: -3912624205315590176
+      8-Frame Green Dress Idle Sprite Sheet_2: -997655495386857676
+      8-Frame Green Dress Idle Sprite Sheet_20: -1404933541200079970
+      8-Frame Green Dress Idle Sprite Sheet_21: 2766369319671587917
+      8-Frame Green Dress Idle Sprite Sheet_22: -1578386234593571417
+      8-Frame Green Dress Idle Sprite Sheet_23: -3961284717064710289
+      8-Frame Green Dress Idle Sprite Sheet_24: -209754770320318490
+      8-Frame Green Dress Idle Sprite Sheet_25: -911815552531545560
+      8-Frame Green Dress Idle Sprite Sheet_26: -3859020499371500857
+      8-Frame Green Dress Idle Sprite Sheet_27: -7041125418773266014
+      8-Frame Green Dress Idle Sprite Sheet_28: -461998806423027764
+      8-Frame Green Dress Idle Sprite Sheet_29: -8400856984305084628
+      8-Frame Green Dress Idle Sprite Sheet_3: -1826164104344018777
+      8-Frame Green Dress Idle Sprite Sheet_30: -1824145043910944412
+      8-Frame Green Dress Idle Sprite Sheet_31: 4448791405067454867
+      8-Frame Green Dress Idle Sprite Sheet_32: -3057886252709060834
+      8-Frame Green Dress Idle Sprite Sheet_33: 5910491104646995810
+      8-Frame Green Dress Idle Sprite Sheet_34: 4922695141237818031
+      8-Frame Green Dress Idle Sprite Sheet_35: 5327678663733871027
+      8-Frame Green Dress Idle Sprite Sheet_36: 4183871845977939407
+      8-Frame Green Dress Idle Sprite Sheet_37: 120242321706847394
+      8-Frame Green Dress Idle Sprite Sheet_38: -3616545930179779055
+      8-Frame Green Dress Idle Sprite Sheet_39: 7781922410937636467
+      8-Frame Green Dress Idle Sprite Sheet_4: -860193073339361731
+      8-Frame Green Dress Idle Sprite Sheet_40: 5392286230760163023
+      8-Frame Green Dress Idle Sprite Sheet_41: -6588227190451808698
+      8-Frame Green Dress Idle Sprite Sheet_42: -5180344515811709856
+      8-Frame Green Dress Idle Sprite Sheet_43: -7286602730043442796
+      8-Frame Green Dress Idle Sprite Sheet_44: -1093023766282375170
+      8-Frame Green Dress Idle Sprite Sheet_45: -3067657143427743464
+      8-Frame Green Dress Idle Sprite Sheet_46: 8180710118842605301
+      8-Frame Green Dress Idle Sprite Sheet_47: 7816541427584708451
+      8-Frame Green Dress Idle Sprite Sheet_48: -2923644939495948912
+      8-Frame Green Dress Idle Sprite Sheet_49: -4598888255819188827
+      8-Frame Green Dress Idle Sprite Sheet_5: 6474498694942451286
+      8-Frame Green Dress Idle Sprite Sheet_50: -2877819504324736721
+      8-Frame Green Dress Idle Sprite Sheet_51: 705598510589255611
+      8-Frame Green Dress Idle Sprite Sheet_52: 2053465371138839694
+      8-Frame Green Dress Idle Sprite Sheet_53: 1861615506742032746
+      8-Frame Green Dress Idle Sprite Sheet_54: 930615760724085924
+      8-Frame Green Dress Idle Sprite Sheet_55: -1145363139114922635
+      8-Frame Green Dress Idle Sprite Sheet_56: -6784008180183761646
+      8-Frame Green Dress Idle Sprite Sheet_57: -4558902390083615489
+      8-Frame Green Dress Idle Sprite Sheet_58: 4105727712163869375
+      8-Frame Green Dress Idle Sprite Sheet_59: -4319438121218265287
+      8-Frame Green Dress Idle Sprite Sheet_6: -7702759907621120553
+      8-Frame Green Dress Idle Sprite Sheet_60: -2633645512192456817
+      8-Frame Green Dress Idle Sprite Sheet_61: 4594852682709541138
+      8-Frame Green Dress Idle Sprite Sheet_62: -811128836449694412
+      8-Frame Green Dress Idle Sprite Sheet_63: -7481768470660539290
+      8-Frame Green Dress Idle Sprite Sheet_64: 4414475333256284498
+      8-Frame Green Dress Idle Sprite Sheet_65: 7144073426426435198
+      8-Frame Green Dress Idle Sprite Sheet_66: -5560903377282497974
+      8-Frame Green Dress Idle Sprite Sheet_67: 8423484378565102888
+      8-Frame Green Dress Idle Sprite Sheet_68: 3687182974769022375
+      8-Frame Green Dress Idle Sprite Sheet_69: 7308573159167489033
+      8-Frame Green Dress Idle Sprite Sheet_7: -7437613472648494541
+      8-Frame Green Dress Idle Sprite Sheet_70: -1308479151639191588
+      8-Frame Green Dress Idle Sprite Sheet_8: -3308124587356559317
+      8-Frame Green Dress Idle Sprite Sheet_9: -6611801427678385007
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
