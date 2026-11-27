@@ -1,5 +1,4 @@
 using UnityEngine;
-using SlotGameLib;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine.UI;
@@ -7,54 +6,58 @@ using System.Collections;
 
 public class GameManager : MonoBehaviour
 {
+    #region Variables
     public static GameManager Instance;
 
-    [Header("------------------- Symbol Section ----------------")]
+    [Header("------------------- Collections Section ----------------")]
     public List<SpriteRenderer> reel1 = new();
     public List<SpriteRenderer> reel2 = new();
     public List<SpriteRenderer> reel3 = new();
-
-    public int availableGold { get; private set; }
-    public int betAmount { get; set; }
-    
-    [Header("------------------- GameObject Section ----------------")]
-    public GameObject betPanel;
-    public GameObject popupPanel;
-    public GameObject stickPressed;
-
-    [Header("------------------- Button Section ----------------")]
-    public GameObject startBTN;
-    public Button yesBTN;
-    public Button noBTN;
-    public Button okBTN;
-
-    public Button stick;
-
-    [Header("------------------- TextBox Section ----------------")]
-    public TMP_Text goldBarText;
-    public TMP_Text infoTitleText;
-    public TMP_Text infoMsgText;
-
-    [Header("------------------- AudioSource Section ----------------")]
-    public AudioSource sfxSource;
-    public AudioSource mainAud;
-    public AudioSource girlSource;
-
-
     public List<Sprite> symbolSprites = new();
 
-    bool stopReel1, stopReel2, stopReel3;
+    [Header("------------------- Value Section ----------------")]
+    public int availableGold { get; private set; }
 
+    int betAmount;
     int r1ID, r2ID, r3ID;
     int magicNumber = -1;
     int obtainedGold;
+    int n, o, p;
+    [SerializeField] int initialGold = 2000;
 
-    public int initialGold = 2000;
-    public AudioSource reel1Aud, reel2Aud, reel3Aud;
-    public AudioClip runningClip, stopedClip, winClip;
-    public AudioClip yayClip, giggleClip;
+    [Header("------------------- GameObject Section ----------------")]
+    [SerializeField] GameObject betPanel;
+    [SerializeField] GameObject popupPanel;
+    [SerializeField] GameObject stickPressed;
+    [SerializeField] GameObject startBTN;
+    [SerializeField] GameObject vfx;
 
-    public GameObject vfx;
+    [Header("------------------- Button Section ----------------")]
+    [SerializeField] Button yesBTN;
+    [SerializeField] Button noBTN;
+    [SerializeField] Button okBTN;
+
+    [SerializeField] Button stick;
+
+    [Header("------------------- TextBox Section ----------------")]
+    [SerializeField] TMP_Text goldBarText;
+    [SerializeField] TMP_Text infoTitleText;
+    [SerializeField] TMP_Text infoMsgText;
+
+    [Header("------------------- Audio Section ----------------")]
+    [SerializeField] AudioSource sfxSource;
+    [SerializeField] AudioSource mainAud;
+    [SerializeField] AudioSource girlSource;
+    [SerializeField] AudioSource reel1Aud, reel2Aud, reel3Aud;
+    [SerializeField] AudioClip runningClip, stopedClip, winClip;
+    [SerializeField] AudioClip yayClip, giggleClip;
+
+    [Header("------------------- Others ----------------")]
+    bool stopReel1 = false, stopReel2 = false, stopReel3 = false;
+
+    #endregion
+
+    // Creating Singleton for GameManager
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -62,8 +65,13 @@ public class GameManager : MonoBehaviour
         Instance = this;
     }
 
-    int n, o, p;
     void Start()
+    {
+        InitializeGame();
+    }
+
+    //Initializing Game Data
+    void InitializeGame()
     {
         availableGold = initialGold;
         UpdateGoldBar();
@@ -73,6 +81,7 @@ public class GameManager : MonoBehaviour
         magicNumber = Random.Range(5, 8);
     }
    
+    // RotateReel 1 is called to rotate symbols/animate reel1 until stopped
     void RotateReel1()
     {
         if (stopReel1)
@@ -110,6 +119,7 @@ public class GameManager : MonoBehaviour
         n--;
     }
 
+    // RotateReel 2 is called to rotate symbols/animate reel2 until stopped
     void RotateReel2()
     {
         if (stopReel2)
@@ -147,6 +157,7 @@ public class GameManager : MonoBehaviour
         o--;
     }
 
+    // RotateReel 3 is called to rotate symbols/animate reel3 until stopped
     void RotateReel3()
     {
         if (stopReel3)
@@ -185,23 +196,21 @@ public class GameManager : MonoBehaviour
         p--;
     }
 
-    void Update()
-    {
-        
-    }
-
+    //Activates bet panel on bet click
     public void OnStartClick()
     {
         startBTN.SetActive(false);
         ActivateObject(betPanel);
     }
 
+    // Closes bet panel on exit click
     public void OnExitClick()
     {
         betPanel.SetActive(false);
         ActivateObject(startBTN);
     }
 
+    // Creates a pop up for bet confirmation
     public void ShowBettingPopUP(int betValue)
     {
         ActivateObject(popupPanel);
@@ -220,13 +229,19 @@ public class GameManager : MonoBehaviour
             infoMsgText.text = $"You do not have enough Gold to bet !";
             infoTitleText.text = "Notice";
 
+            girlSource.clip = giggleClip;
+            girlSource.Play();
+
             okBTN.gameObject.SetActive(true);
         }
     }
 
+    // Opens pop up and Displays bet result
     public void ShowResultopUP()
     {
         ActivateObject(popupPanel);
+
+        //On User win
         if (r1ID == r2ID && r1ID == r3ID)
         {
             infoMsgText.text = $"Congratulations you have won the <color=yellow>{RewardMultiplier(r1ID)}x </color>bet!";
@@ -244,6 +259,7 @@ public class GameManager : MonoBehaviour
             girlSource.Play();
             vfx.SetActive(true);
         }
+        // On user lose
         else
         {
             infoMsgText.text = $"You lost the bet! Better Luck next time!";
@@ -264,6 +280,7 @@ public class GameManager : MonoBehaviour
         startBTN.GetComponent<Button>().interactable = true;
     }
 
+    // Deducts availableGold on bet confirmation
     public void OnBetConfirm()
     {
         DeactivateObject(popupPanel);
@@ -279,6 +296,7 @@ public class GameManager : MonoBehaviour
         startBTN.GetComponent<Button>().interactable = false;
     }
 
+    // closes pop up when bet canceled
     public void OnBetCanceled()
     {
         DeactivateObject(popupPanel);
@@ -288,16 +306,19 @@ public class GameManager : MonoBehaviour
         noBTN.gameObject.SetActive(false);
     }
 
+    // Updates availableGold on Gold Display bar
     void UpdateGoldBar()
     {
         goldBarText.text = $"{availableGold}";
     }
 
+    // Enables Machine Stick Interactivity
     public void EnableStick()
     {
         stick.interactable = true;
     }
 
+    // Generates Random number per reel and Rotates them for certain number of seconds
     public void OnStickPress()
     {
         stick.interactable = false;
@@ -322,10 +343,12 @@ public class GameManager : MonoBehaviour
         Invoke(nameof(Stop3), 6f);
     }
 
+    // Reel Stopper Helper
     void Stop1() { stopReel1 = true; }
     void Stop2() { stopReel2 = true; }
     void Stop3() { stopReel3 = true; }
 
+    // Returns Reward Multiplier based on the symbol id
     public int RewardMultiplier(int id)
     {
         switch (id)
@@ -339,8 +362,7 @@ public class GameManager : MonoBehaviour
         return 0;
     }
 
-
-   
+    // updates available gold on bet win
     IEnumerator UpdateGoldCR(int total)
     {
         print("Increase");
@@ -360,6 +382,7 @@ public class GameManager : MonoBehaviour
         StopCoroutine(nameof(UpdateGoldCR));
     }
 
+    // Deducts Gold from availableGold on bet confirm
     IEnumerator DeductGoldCR(int total)
     {
         print("Deduct");
@@ -379,11 +402,14 @@ public class GameManager : MonoBehaviour
         StopCoroutine(nameof(DeductGoldCR));
     }
 
+    // Deactivate helper
     public void DeactivateObject(GameObject obj)
     {
         obj.SetActive(false);
         sfxSource.Play();
     }
+
+    // Activate Helper
     public void ActivateObject(GameObject obj)
     {
         obj.SetActive(true);
